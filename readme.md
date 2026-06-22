@@ -4,3 +4,4 @@ the best ways are:
 - sleep
 - code
 - repeat
+- you are awesome
