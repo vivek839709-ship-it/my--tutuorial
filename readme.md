@@ -5,3 +5,6 @@ the best ways are:
 - code
 - repeat
 - you are awesome
+
+## summary 
+its a nice repo
