@@ -1,5 +1,6 @@
-<!-- the best repo on github -->
+# the best repo on git tutorial
 the best ways are:
 - eat
 - sleep
 - code
+- repeat
