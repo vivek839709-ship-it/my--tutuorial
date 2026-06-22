@@ -1,1 +1,5 @@
-hi ia m rread
+<!-- the best repo on github -->
+the best ways are:
+- eat
+- sleep
+- code
